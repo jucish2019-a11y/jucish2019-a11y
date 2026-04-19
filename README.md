@@ -31,7 +31,6 @@ I don't wait for engineering resources. I build what's needed.
 
 | Project | Stack | Status |
 |---|---|---|
-| 🏢 **Becoya Internal CRM** | Next.js 14, SQLite, Prisma, TypeScript | Active |
 | 🤖 **AI Stakeholder Identification Tool** | Python, Claude API, image recognition | Active |
 | 🔊 **Audio Processing Suite** | Python (transcription, splitting, conversion) | Active |
 | 📚 **INKWELL Manga Reader** | React, MangaDex API, Claude API routing | Complete |
@@ -111,7 +110,7 @@ Claude                                    →  architecture, complex debugging
 
 ### Long game
 
-Building toward a company in Benin focused on **healthcare innovation, AI, and data-driven tools** for underserved markets. Every project I ship is a brick in that foundation.
+Building toward a future focused on **healthcare innovation, AI, and data-driven tools** for underserved markets. Every project I ship is a brick in that foundation.
 
 ---
 
